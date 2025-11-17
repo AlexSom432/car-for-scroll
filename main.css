@@ -1,0 +1,78 @@
+body {
+            height: 300vh;
+            margin: 0;
+            background: linear-gradient(to bottom, #1a2a6c, #b21f1f, #fdbb2d);
+            font-family: Arial, sans-serif;
+            overflow-x: hidden;
+        }
+        
+        .car-container {
+            position: fixed;
+            bottom: -80px;
+            left: 0;
+            width: 100%;
+            z-index: 10;
+        }
+        
+        .car-wrapper {
+            position: relative;
+            width: 600px;
+            height: 350px;
+            
+            left: 20px;
+        }
+        
+        .car-body {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background:  url(./pngegg.png) center/contain no-repeat;
+            z-index: 2;
+        }
+        
+        .wheel {
+            position: absolute;
+            width: 72px; 
+            height: 72px; 
+            background: transparent url(./klipartz.com.png) center/contain no-repeat;
+            z-index: 3;
+            bottom: 120px; 
+        }
+        
+        .front-wheel {
+            left: 118px;
+        }
+        
+        .back-wheel {
+            right: 113px;
+        }
+        .car-container, .car-wrapper, .car-body, .wheel {
+            background-color: transparent !important;
+        }
+        
+        .road {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 80px;
+            background: #333;
+            z-index: 1;
+        }
+        
+        .center-line {
+            position: absolute;
+            top: 50%;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: repeating-linear-gradient(
+                to right,
+                yellow 0,
+                yellow 20px,
+                transparent 20px,
+                transparent 40px
+            );
+            transform: translateY(-50%);
+        }
+       
